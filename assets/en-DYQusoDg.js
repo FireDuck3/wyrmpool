@@ -1,0 +1,1 @@
+export{t as en}from"./en-C_5SSMGD.js";
